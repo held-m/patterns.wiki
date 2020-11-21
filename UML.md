@@ -5,3 +5,6 @@ It's not a UML book or guide. It's just a place with some explanation that helps
 
 **1. Realization**. Realization is a relationship between the interface and the implementing class.
 ![](https://simonenko.club/patterns/uml/realization.svg)
+
+**2. Inheritance**. Represents an "is-a" relationship.
+![](https://simonenko.club/patterns/uml/inheritance.svg)
