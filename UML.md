@@ -16,6 +16,6 @@ It's not a UML book or guide. It's just a place with some explanation that helps
 
 
 **4. Composition**. A special type of aggregation. Objects of Class2 live and die with Class1.
-![](https://simonenko.club/patterns/uml/composition1.svg)
+![](https://simonenko.club/patterns/uml/composition.svg)
 
 
