@@ -13,4 +13,5 @@
 4. Where should I put my pattern?
 > /patterns/%GroupOfPattern%/%NameofPattern%/%NameOfYourPattern%/
 /patterns/%GroupOfPattern%/%NameofPattern%/%NameOfYourPattern%/README.md
+
 TODO: make a picture of the directory scheme.
