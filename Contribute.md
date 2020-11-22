@@ -10,7 +10,7 @@
     * Elements of the UML diagram you find here(TODO: make a link)  
 3. Add some explanation
 
-4. Where should I put my code?
+4. Where should I put my pattern?
 > /patterns/%GroupOfPattern%/%NameofPattern%/%NameOfYourPattern%/
-
+/patterns/%GroupOfPattern%/%NameofPattern%/%NameOfYourPattern%/README.md
 TODO: make a picture of the directory scheme.
