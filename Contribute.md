@@ -23,5 +23,6 @@
 
 6. Create a branch
     * Name of the branch must be: %yourGitNickname%NameOfPattern%. Example: held-m-AbstractFactory
+    
 
    
