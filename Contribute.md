@@ -4,5 +4,8 @@
     * Give a good name to your main directory. 
     * Give a good name to your Classes.
     * Write comments if need it 
-2. Make a UML diagram 
+2. Make a UML diagram.
+    * Best way make UML diagram use Figma
+    * The UML diagram must match the code
+    * Elements of the UML diagram you find here(make link)  
 3. Add some explanation
