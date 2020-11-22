@@ -14,5 +14,11 @@
 > /patterns/%GroupOfPattern%/%NameofPattern%/%NameOfYourPattern%/
 /patterns/%GroupOfPattern%/%NameofPattern%/%NameOfYourPattern%/README.md  
 
-TODO: make a picture of the directory scheme.  
+    TODO: make a picture of the directory scheme. 
+ 
 5. How to add a picture to README.md
+    * Write the name of a picture. Example: (picture: 1) or (picture: Class A)
+    * Name picture in README.md and in Figma must be same
+    * Write a link on the Figma image
+
+   
