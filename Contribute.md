@@ -22,6 +22,6 @@
     * Write a link on the Figma image
 
 6. Create a branch
-    * Name of the branch must be: %yourGitNickname%NameOfPattern%. Example: held-mAbstractFactory
+    * Name of the branch must be: %yourGitNickname%NameOfPattern%. Example: held-m-AbstractFactory
 
    
