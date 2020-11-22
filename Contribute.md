@@ -13,4 +13,5 @@
 Where should I put my code?
 
 > /patterns/%GroupOfPattern%/%NameofPattern%/%NameOfYourPattern%/
+
 TODO: make a picture of the directory scheme.
